@@ -1,0 +1,7 @@
+C:\Users\Ahmed\Documents\DeskTopApp\DataSetPractice\bin\Debug\DataSetPractice.exe.config
+C:\Users\Ahmed\Documents\DeskTopApp\DataSetPractice\bin\Debug\DataSetPractice.exe
+C:\Users\Ahmed\Documents\DeskTopApp\DataSetPractice\bin\Debug\DataSetPractice.pdb
+C:\Users\Ahmed\Documents\DeskTopApp\DataSetPractice\obj\Debug\DataSetPractice.csproj.AssemblyReference.cache
+C:\Users\Ahmed\Documents\DeskTopApp\DataSetPractice\obj\Debug\DataSetPractice.csproj.CoreCompileInputs.cache
+C:\Users\Ahmed\Documents\DeskTopApp\DataSetPractice\obj\Debug\DataSetPractice.exe
+C:\Users\Ahmed\Documents\DeskTopApp\DataSetPractice\obj\Debug\DataSetPractice.pdb
